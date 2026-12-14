@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <table border="1">
+    <caption>school time table</caption>
+    <thead>
+      <tr>
+        <th></th>
+        <th>8 am - 9 am</th>
+        <th>9 am - 10 am</th>
+        <th>10 am - 11 am</th>
+        <th>11 am - 11:30 am</th>
+        <th>11:30 am - 12:30 pm</th>
+        <th>12 pm - 1 pm</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Monday</th>
+        <td>Maths</td>
+        <td>Physics</td>
+        <td>Chemistry</td>
+        <td rowspan="5" style="text-align: center;">Break</td>
+        <!-- <td>Biology</td> -->
+        <td colspan="2" style="text-align: center;">English</td>
+      </tr>
+      <tr>
+        <th scope="row">Tuesday</th>
+        <td>Maths</td>
+        <td>Physics</td>
+        <td>Chemistry</td>
+        <td>Biology</td>
+        <td>English</td>
+      </tr>
+      <tr>
+        <th scope="row">Wednesday</th>
+        <td colspan="2" style="text-align: center;">Maths</td>
+        <!-- <td>Physics</td> -->
+        <td>Chemistry</td>
+        <td>Biology</td>
+        <td>English</td>
+      </tr>
+      <tr scope="row">
+        <th>Thursday</th>
+        <td>Maths</td>
+        <td>Physics</td>
+        <td>Chemistry</td>
+        <td>Biology</td>
+        <td>English</td>
+      </tr>
+      <tr>
+        <th scope="row">Friday</th>
+        <td>Maths</td>
+        <td colspan="2" style="text-align: center;">Physics</td>
+        <!-- <td>Chemistry</td> -->
+        <td colspan="2" style="text-align: center;">Biology</td>
+        <!-- <td>English</td> -->
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

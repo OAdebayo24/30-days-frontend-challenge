@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+</head>
+<body>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student Details</legend>
+      <p>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+      </p>
+      <p>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </p>
+    </fieldset>
+    <p>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+      </p>
+      <p>
+        <label for="DOB">Date of Birth:</label>
+        <input type="date" id="DOB" name="DOB" required>
+      </p>
+      <p>
+        <p>Gender:</p>
+        <label for="male">Male
+          <input type="radio" name="gender" id="male">
+        </label>
+      
+        <label for="female">Female
+          <input type="radio" name="gender" id="female">
+        </label>
+      </p>
+      <p>
+        <select name="courses" id="courses">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="javascript">JavaScript</option>
+        </select>
+      </p>
+      <p>
+        <label for="interest">Your Interest
+          <input type="checkbox" name="interest" id="interest">
+        </label>
+      </p>
+      <p>
+        <textarea name="message" id="message" cols="30" rows="10">
+          enter your message
+        </textarea>
+      </p>
+      <button type="submit">Submit</button>
+      <button type="reset">Clear form</button>
+  </form>
+</body>
+</html>
